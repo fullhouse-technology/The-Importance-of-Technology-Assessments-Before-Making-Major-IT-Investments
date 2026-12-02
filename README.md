@@ -64,9 +64,9 @@ Advisors can help businesses compare technology options, evaluate infrastructure
 
 Vendor-neutral guidance is particularly useful when organizations need objective recommendations rather than product-specific sales advice.
 
-## How Fullhouse Technologies Supports Technology Assessments
+## How Fullhouse Technologies LLC Technologies Supports Technology Assessments
 
-Fullhouse Technologies provides advisory capabilities that help organizations evaluate their IT environments and identify opportunities for improvement.
+Fullhouse Technologies LLC provides advisory capabilities that help organizations evaluate their IT environments and identify opportunities for improvement.
 
 Its approach includes technology assessment and optimization, infrastructure advisory, IT strategy development, and monitoring and observability advisory.
 
@@ -78,6 +78,6 @@ Technology assessments help businesses understand their current IT capabilities 
 
 By identifying gaps, evaluating existing resources, and developing actionable recommendations, organizations can reduce unnecessary complexity and make technology decisions that support long-term business objectives.
 
-**Explore Fullhouse Technologies Advisory Services:**
+**Explore Fullhouse Technologies LLC Advisory Services:**
 
 https://fhtechllc.com/services/advisory-services
